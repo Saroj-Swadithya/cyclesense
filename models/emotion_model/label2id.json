@@ -1,0 +1,15 @@
+{
+    "happiness": 0,
+    "sadness": 1,
+    "neutral": 2,
+    "love": 3,
+    "surprise": 4,
+    "fear": 5,
+    "confusion": 6,
+    "disgust": 7,
+    "desire": 8,
+    "shame": 9,
+    "sarcasm": 10,
+    "guilt": 11,
+    "anger": 12
+}
